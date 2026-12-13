@@ -34,5 +34,3 @@ With **Jenoxa**, a recruiter defines campaign criteria, receives CVs, and review
 ## Looking for a PFE internship — January 2027
 
 I am looking for a final-year internship in **AI or Data starting in January 2027**. I enjoy connecting model behavior with the data, services, and user workflows around it.
-
-[Contact me on GitHub](https://github.com/Jabour-Salahddine) · [Explore Jenoxa](https://jenoxa.com)
